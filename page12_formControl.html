@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang = "en">
+<head>
+    <meta charset = "UTF-8">
+    <meta name = "viewport" content = "width = device - width, initial - scale = 1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>폼 안에 들어가는 다양한 입력 컨트롤</h1>
+    <form action = "joinProc.jsp" method = "get">
+        <fieldset>
+            <legend>:::회원 가입:::</legend>
+            <label for = "">이름</label>
+            <input type = "text" name = "name" id = "name">
+            <br><br>
+
+            <label for = "photo">사진</label>
+            <input type = "file" name = "photo" id = "photo">
+            <br><br>
+
+            <label for = "">
+                성별(단일 선택)
+            </label>
+            <!-- 단일 선택 : radio name값이 같은 것들 중에 1개 선택 -->
+            <label for = "gen1">
+                <input type = "radio" name = "gen" id = "gen1" value = "M" checked = "checked">남자
+            </label>
+            <label for = "gen2">
+                <input type = "radio" name = "gen" id = "gen2" value = "W">여자
+            </label>
+            <br><br>
+            <!-- 다중 선택 : checkbox name값이 같은 것들 중에 여러 개 선택 -->
+            취미 (다중선택)
+            <label>
+                <input type = "checkbox" name = "hobby" value = "reading">독서
+            </label>
+            <label>
+                <input type = "checkbox" name = "hobby" value = "reading">운동
+            </label>
+            <label>
+                <input type = "checkbox" name = "hobby" value = "reading">영화감상
+            </label>
+            <br><br>
+<!-- http://127.0.0.1:5500/joinProc.jsp?name=Tom&photo=%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7+2026-01-13+182059.png&gen=M&hobby=reading&hobby=reading -->
+            드롭다운 리스트(콤보박스)
+            <select name = "job" id = "job">
+                <option value = "">::직업을 선택하세요</option>
+                <option value = "engineer">시스템 엔지니어</option>
+                <option value = "frontend">프런트엔드 개발자</option>
+                <option value = "backend">백엔드 개발자</option>
+            </select>
+            <br><br>
+            <!-- select => 단일선택
+            multiple 속성을 주면 다중선택이 되며
+            펄친 목록 형태가 된다
+            -->
+            사용 가능한 언어
+            <select name = "lang" id = "lang">
+                <option value = "python">Python</option>
+                <option value = "html">html</option>
+                <option value = "java">Java</option>
+                <option value = "javascript">Javascript</option>
+            </select>
+            <br><br>
+
+            자기소개
+            <textarea name = "intro" id = "intro"
+                rows = "7" cols = "50"></textarea>
+            <br><br>
+
+            히든 필드
+            <input type = "hidden" name = "secret" value = "TopSecret">
+<!-- http://127.0.0.1:5500/joinProc.jsp?name=&photo=&gen=M&job=&lang=python&intro=&secret=TopSecret -->
+            <br><br>
+            <button type = "submit">회원가입</button>
+            <button type = "reset">초기화</button>
+            <button type = "button" onclick = "window.confirm('종료할까요?')">종료</button>
+        </fieldset>
+    </form>
+</body>
+</html>

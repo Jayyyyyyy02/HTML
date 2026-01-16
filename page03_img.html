@@ -1,0 +1,43 @@
+<!-- 배경이미지/중간사이즈 아무거나/아이콘 정도 작은 사이즈 이미지
+10개 준비해서 images안에 넣어두세요 -->
+<!DOCTYPE html>
+<html> <!--html에 > 자식을 넣는것 -->
+    <head>
+        <title>page03_img.html</title>
+    </head>
+    <body>
+        <h1>이미지 태그 - img (inline요소)</h1>
+        <img src = "images/r1.jpg" alt = "배경이미지 입니다"
+        width = "500" height = "400">
+        <!-- 상대경로
+         scr 속성 필수
+         alt : 이미지가 안보인 경우 대체할 설명 텍스트
+         width : 폭, height : 높이. 단위를 지정하지 않으면 px이 기본단위
+         -->
+         <img src = "images/r2.jpg" width = "500" height = "400"/>
+         <!-- 상대경로 : 현재 실행중인 파일(html)이 있는 경로를 기준으로 이미지파일을 찾는다
+          . : 현재 디렉토리
+          .. : 현재 디렉토링의 한 단계 상위
+          ../../ : 2단계 상위 디렉토리에서 파일을 찾는다
+           -->
+         <img src = "images/r3.jpg" width = "500" height = "400">
+         <!-- 절대경로 -->
+        <hr>
+        <img scr = "http://127.0.0.1:5500/images/">
+        <!-- 절대경로 -->
+        <!-- 
+        상대경로 :
+        절대경로 : 웹서버 루트 디렉토를 기준으로 경로 잡는 방식
+        / : 웹서버의 루트 디렉토리 
+        -->
+    <hr color = "red" />
+    <figure>
+        <img src = "" />
+        <figcaption></figcaption>
+    </figure>
+    <img src = "https://dimg.donga.com/wps/NEWS/IMAGE/2022/01/28/111500268.2.jpg"
+    width = "90%"
+    />
+    <figcaption>강아지</figcaption>
+    </body>
+</html>

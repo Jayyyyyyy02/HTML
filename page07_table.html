@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name = "viewport" content = "width = device - width, initial - scale = 1.0">
+    <title>page07_table.html</title>
+</head>
+<body>
+    <h1>table 태그 - 표 만들기</h1>
+    <!-- 3행 2열 테이블 : tr이 3개, 각 행마다 td는 2개 -->
+     <table border = "1" width = "400" height = "150">
+        <caption>표 1 - 월별 저축액</caption>
+        <!-- 1행 -->
+     <tr>
+        <th>month</th>
+        <th>Savings</th>
+     </tr>
+     <!-- 2행 -->
+      <tr>
+        <!-- 2열 -->
+        <td>jan</td>
+        <td>100,100</td>
+     </tr>
+     <!-- 3열 -->
+     <tr>
+        <!-- 2열 -->
+        <td>Feb</td>
+        <td>300,0000</td>
+     </tr>
+    </table>
+    <hr color = "red" size = "5">
+    <h2>우리반 연락처</h2>
+    <!-- 3행 4열 테이블 만드세요
+    폭: 80% 
+    높이: 200px
+    1행 테이블 제목 
+    번호 이름 연락처 주소
+    2~3행 홍길동/김철수 데이터 채우기
+
+    테이블 제목은 thead태그로 감싸기
+    테이블 내용은 tbody로 감싸기
+    -->
+
+    <table border = "1" width = "80%" height = "200" align = "center" 
+    bgcolor = "#23ABCD" bordercolor = "maroon" cellpading = "20"
+    cellspacing = "10" background = "images/r3.jpg">
+    <caption>표2-우리반 연락처</caption>
+    <thead>
+        <tr bgcolor ="navy" style="color: aliceblue;">
+            <th>번호</th>
+            <th>이름</th>
+            <th>연락처</th>
+            <th>주소</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td bgcolor = "#efefef">1</td>
+            <td bgcolor = "lightblude">홍길동</td>
+            <td background = "images/r1.jpg">2222-3333</td>
+            <td>서울 동작구</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>김철수</td>
+            <td>4222-4333</td>
+            <td>서울 강서구</td>
+        </tr>
+    </tbody>
+    <tfoot>
+        <tr>
+            <td>우리반 인원수</td>
+            <td colspan = "3">총 2명</td>
+            <!-- colspan: 열을 병합할 때 사용
+                 rowspan: 행을 병합할 때 사용
+              -->
+        </tr>
+    </tfoot>
+</table>
+
+</body>
+</html>
